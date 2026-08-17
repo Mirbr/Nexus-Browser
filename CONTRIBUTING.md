@@ -16,7 +16,7 @@ python main.py
 1. Fork de repository
 2. Maak een branch: `git checkout -b feature/mijn-feature`
 3. Commit je wijzigingen met een duidelijke boodschap
-4. Zorg dat `python -m py_compile main.py core/*.py ui/*.py` slaagt zonder fouten
+4. Zorg dat `python -m compileall main.py core ui` slaagt zonder fouten
 5. Open een pull request tegen `main` met een korte uitleg van wat en waarom
 
 ## Codestijl

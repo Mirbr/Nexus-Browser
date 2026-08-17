@@ -27,7 +27,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Byte-compile all Python files
-        run: python -m py_compile main.py core/*.py ui/*.py
+        run: python -m compileall -q main.py core ui
 
       - name: Verify imports resolve
         run: python -c "import main"
