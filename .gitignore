@@ -1,0 +1,29 @@
+# --- Persoonlijke/lokale data (NOOIT publiceren) ---
+nexus_data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- PyInstaller build-artefacten ---
+build/
+dist/
+*.spec.bak
+
+# --- Editor/IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- OneDrive/Windows sync-artefacten ---
+*.lnk
